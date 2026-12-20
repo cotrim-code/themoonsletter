@@ -121,5 +121,27 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
+		<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const popup = document.getElementById("creationPopup");
+    const close = document.getElementById("creationClose");
+
+    if (!popup || !close) {
+        console.error("Pop-up ou botão não encontrado!");
+        return;
+    }
+
+    // Exibe o popup
+    popup.style.display = "flex";
+
+    // Fecha o popup
+    close.addEventListener("click", function () {
+        popup.classList.add("fade-out");
+    });
+
+});
+</script>
+
 </body>
 </html>
