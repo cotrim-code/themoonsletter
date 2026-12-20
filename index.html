@@ -37,10 +37,11 @@
         <p>
             Saiba como será seu 2027 de forma aprofundada
              De R$200,00 por 
-              R$150,00
+             <strong>R$ 150,00</strong>
 
         </p>
-
+	</div>
+</div>
 <div class="stars"></div>
 <div class="spider"></div>
 
@@ -121,23 +122,24 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
-		<script>
+<script>
 document.addEventListener("DOMContentLoaded", function () {
 
     const popup = document.getElementById("creationPopup");
     const close = document.getElementById("creationClose");
 
-    if (!popup || !close) {
-        console.error("Pop-up ou botão não encontrado!");
-        return;
-    }
+    if (!popup || !close) return;
 
-    // Exibe o popup
-    popup.style.display = "flex";
-
-    // Fecha o popup
     close.addEventListener("click", function () {
         popup.classList.add("fade-out");
+
+        setTimeout(() => {
+            popup.remove();
+        }, 500);
+    });
+
+});
+</script>
     });
 
 });
