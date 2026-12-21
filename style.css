@@ -1115,3 +1115,56 @@ footer {
         font-size: 0.9rem;
     }
 }
+.btn-agendar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 32px;
+    margin-top: 20px;
+
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    color: #fff;
+    text-decoration: none;
+
+    background: linear-gradient(
+        135deg,
+        #8e44ad,
+        #5b1685,
+        #321044
+    );
+
+    border: 1px solid #c77dff;
+    border-radius: 50px;
+
+    box-shadow:
+        0 0 10px rgba(162, 89, 255, 0.5),
+        0 0 25px rgba(162, 89, 255, 0.2);
+
+    transition: all 0.35s ease;
+}
+
+.btn-agendar:hover {
+    transform: translateY(-4px) scale(1.04);
+
+    background: linear-gradient(
+        135deg,
+        #b56be0,
+        #8426b5,
+        #5b1685
+    );
+
+    box-shadow:
+        0 0 15px #c77dff,
+        0 0 35px rgba(162, 89, 255, 0.6);
+
+    border-color: #e0b3ff;
+}
+
+.btn-agendar:active {
+    transform: scale(0.97);
+}
